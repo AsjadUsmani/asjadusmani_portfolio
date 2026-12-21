@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 398" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#b66347"/><stop offset="1" stop-color="#ffcba4"/></linearGradient>
+    <linearGradient id="fabric">
+      <stop stop-color="#ae5437"/><stop offset=".18" stop-color="#e07b4e"/><stop offset=".27" stop-color="#b25f41"/>
+      <stop offset=".48" stop-color="#ee976c"/><stop offset=".64" stop-color="#e78d5e"/><stop offset=".8" stop-color="#b45e43"/><stop offset="1" stop-color="#ed9961"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h640v398H0z"/>
+  <path d="M0 82 300 0h182L0 140ZM240 398l400-96v55L430 398Z" fill="#fff1cb" opacity=".22"/>
+  <g transform="translate(53 56)">
+    <rect width="534" height="370" rx="19" y="10" fill="#622d1b" opacity=".22"/>
+    <rect width="534" height="370" rx="19" fill="#fffdf8"/>
+    <text x="24" y="43" font-family="Georgia,serif" font-weight="bold" font-size="25" letter-spacing="-1.35" fill="#271a17">Stitch &amp; Style</text>
+    <text x="249" y="41" font-size="14" fill="#392a22" word-spacing="17">Shop Collection About</text>
+    <path d="M482 29h17l2 16h-21Zm5 2v-3a4 4 0 0 1 8 0v3" fill="none" stroke="#392a22" stroke-width="2"/>
+    <rect x="23" y="73" width="244" height="271" rx="7" fill="#efe8df"/>
+    <g transform="translate(145 113)">
+      <path d="M-68 17-26 0Q0 7 26 0L68 17 102 77 62 96 51 71 56 190Q0 196-56 190L-51 71-62 96-102 77Z" fill="url(#fabric)"/>
+      <path d="M-26 0Q0 7 26 0C20 35-20 35-26 0" fill="#873e2b"/>
+      <path d="M-27 1C-21 38 21 38 27 1M-55 183Q0 189 55 183M-100 71l39 18M100 71 61 89" stroke="#9e5032" stroke-width="2" fill="none"/>
+      <path d="M-67 17Q-46 21-51 73L-45 102M68 17Q45 30 51 71L41 98" fill="none" stroke="#99482d" opacity=".6"/>
+      <text x="20" y="64" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#ffe7ca">S&amp;S</text>
+    </g>
+    <g transform="translate(289 106)" fill="#32241e">
+      <text y="0" font-size="11" letter-spacing="2">ESSENTIALS</text>
+      <text y="36" font-family="Georgia,serif" font-size="27">The Classic Tee</text>
+      <text y="72" font-size="13">Colour — Terracotta</text>
+      <circle cy="96" cx="12" r="10" fill="#c36a42"/><circle cy="96" cx="12" r="13" fill="none" stroke="#b8653f"/>
+      <circle cy="96" cx="44" r="10" fill="#decbb2"/><circle cy="96" cx="76" r="10" fill="#47563d"/>
+      <text y="139" font-size="13">Select size</text>
+      <path d="M0 150h34v28H0zM42 150h34v28H42zM84 150h34v28H84zM126 150h34v28H126z" fill="none" stroke="#cebfb5"/>
+      <path d="M42 150h34v28H42z" fill="#efe4dd" stroke="#382923"/>
+      <text y="169" x="12" font-size="13" word-spacing="30">S M L XL</text>
+      <rect y="197" width="209" height="39" rx="4" fill="#302421"/>
+      <text x="105" y="222" font-size="15" fill="#fff" text-anchor="middle">Add to cart</text>
+    </g>
+  </g>
+</svg>

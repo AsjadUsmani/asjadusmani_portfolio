@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 398" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#c6b6ff"/><stop offset=".47" stop-color="#9679ec"/><stop offset="1" stop-color="#6551bf"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1=".1" x2=".9" y2="1">
+      <stop stop-color="#f1eaff" stop-opacity=".75"/><stop offset="1" stop-color="#bba6fb" stop-opacity=".1"/>
+    </linearGradient>
+    <path id="spark" d="M0 -19 Q3 -3 19 0 Q3 3 0 19 Q-3 3 -19 0 Q-3 -3 0 -19"/>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h640v398H0z"/>
+  <path fill="url(#wave)" d="M-30 335Q130 40 418 -10H690V150L0 450Z"/>
+  <path fill="url(#wave)" d="M0 403Q312 -5 691 43L695 319L0 514Z"/>
+  <g transform="translate(54,56)">
+    <rect width="532" height="374" rx="19" y="10" fill="#21183f" opacity=".22"/>
+    <rect width="532" height="375" rx="19" fill="#fbfaff"/>
+    <path d="M150 0v357H0V19Q0 0 19 0Z" fill="#f1effa"/>
+    <g fill="#744dd9"><use href="#spark" transform="translate(32 35) scale(.93)"/><use href="#spark" transform="translate(45 23) scale(.38)"/></g>
+    <text x="55" y="43" font-size="20" letter-spacing="-.9" font-weight="bold" fill="#2d214b">Synapse</text>
+    <rect x="13" y="73" width="124" height="34" rx="7" fill="#e3dcff"/>
+    <g font-size="13" fill="#4e4862">
+      <text x="43" y="95" fill="#6546b1" font-weight="bold">My notes</text>
+      <text x="43" y="132">AI tutor</text><text x="43" y="168">Flashcards</text>
+      <text x="43" y="204">Quizzes</text>
+    </g>
+    <g fill="none" stroke="#665b83" stroke-width="1.6" stroke-linejoin="round">
+      <rect x="23" y="84" width="12" height="13" rx="2"/><path d="M26 88h6m-6 4h4"/>
+      <path d="M24 134v-10h12v8h-8zM23 162h11v9H23zM26 159h11v9"/>
+      <circle cx="29" cy="199" r="7"/><path d="m26 199 2 2 4-4"/>
+    </g>
+    <circle cx="498" cy="34" r="15" fill="#d5c4fa"/><text x="489" y="38" font-size="11" fill="#513780">AU</text>
+    <text x="178" y="39" fill="#706786" font-size="13">My notes  /  Computer science</text>
+    <text x="178" y="97" font-size="25" letter-spacing="-.85" font-weight="bold" fill="#252035">Data structures</text>
+    <g fill="#dedae9">
+      <rect x="178" y="118" width="305" height="7" rx="3.5"/><rect x="178" y="136" width="253" height="7" rx="3.5"/>
+    </g>
+    <rect x="178" y="169" width="326" height="116" rx="11" fill="#f1edff" stroke="#dbd1ff"/>
+    <use href="#spark" fill="#7047d9" transform="translate(204 196) scale(.6)"/>
+    <text x="223" y="202" font-size="16" font-weight="bold" fill="#5936b4">AI summary</text>
+    <path stroke="#bdb1e4" stroke-width="6" stroke-linecap="round" d="M201 224H478M201 239H469M201 254H371"/>
+    <rect x="178" y="302" width="130" height="36" rx="7" fill="#724dd8"/>
+    <text x="200" y="325" font-size="14" fill="white">Generate quiz</text>
+  </g>
+</svg>
